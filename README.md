@@ -37,7 +37,7 @@ anti - recovery proshippers<br>
 i am very forgetful and likely to not remember singular ints !<br>
 i block freely & use the block requests feature so i know who 2 avoid<br>
  i separate creator/content FREQUENTLY and will indulge in my own interests if 
-they dont directly harm any1 else .
+they dont directly harm any1 else . ( i.e roblox games ,, music artists ,, etc )
 
 </details>
 
